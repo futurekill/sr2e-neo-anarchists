@@ -1,5 +1,14 @@
 # Changelog
 
+## 0.5.0 — 2026-12-12
+
+Requires sr2e 0.183.0 (gear priced by a rating table).
+
+### Added
+- **Forged Credstick and ID (Fake SIN)** (p.103–104), Ratings 1–16, priced by the Creating a Credstick Table:
+  Rating × 2,000¥ (1–4), × 10,000¥ (5–8), × 50,000¥ (9–12), × 250,000¥ (13+). Dropping it on a character asks for the
+  Rating. It replaces the system's Fake SIN, whose price no book prints.
+
 ## 0.4.0 — 2026-11-15
 
 Requires sr2e 0.156.0 (citations).

@@ -8,7 +8,7 @@ A Foundry VTT V13 module bringing *The Neo-Anarchists' Guide to Real Life* (FASA
 |---|---|
 | NAGRL — Weapons | 10 items |
 | NAGRL — Armor & Clothing | 16 items |
-| NAGRL — Gear | 13 items |
+| NAGRL — Gear | 14 items |
 | NAGRL — Transports | 3 actors |
 
 ## Notes
@@ -19,7 +19,7 @@ A Foundry VTT V13 module bringing *The Neo-Anarchists' Guide to Real Life* (FASA
 ## Requirements
 
 - Foundry VTT V13
-- The `sr2e` system, version 0.10.0 or later
+- The `sr2e` system, version 0.183.0 or later
 
 ## Installation
 

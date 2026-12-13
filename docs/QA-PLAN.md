@@ -16,5 +16,7 @@ Manual checks for a live Foundry world with the sr2e system and this module enab
 
 ## 3. Armor, gear and transports
 - [ ] The designer clothing (Armanté, Mortimer of London, Vashon Island, Zoé) equips with its Ballistic/Impact.
+- [ ] Drop **Forged Credstick and ID (Fake SIN)** on a character: the Buy dialog asks for the Rating. Rating 4 lists
+      8,000¥, Rating 5 50,000¥, Rating 13 3,250,000¥ (p.103). Changing the Rating on the item charges the difference.
 - [ ] The coffin-hotel lifestyle and Sharper Image gadgets drop into the gear tab.
 - [ ] The three transports (SV250, China Clipper, Arrow) drag onto a scene; their stat lines match the book (vehicle audit, 0.3.3).
