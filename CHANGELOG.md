@@ -1,5 +1,10 @@
 # Changelog
 
+## 0.5.1 — 2026-12-19
+
+- Verified on Foundry v14 (14.369): every compendium entry loads there. Foundry v13 still works. No content
+  changes.
+
 ## 0.5.0 — 2026-12-12
 
 Requires sr2e 0.183.0 (gear priced by a rating table).

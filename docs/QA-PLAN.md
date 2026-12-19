@@ -20,3 +20,6 @@ Manual checks for a live Foundry world with the sr2e system and this module enab
       8,000¥, Rating 5 50,000¥, Rating 13 3,250,000¥ (p.103). Changing the Rating on the item charges the difference.
 - [ ] The coffin-hotel lifestyle and Sharper Image gadgets drop into the gear tab.
 - [ ] The three transports (SV250, China Clipper, Arrow) drag onto a scene; their stat lines match the book (vehicle audit, 0.3.3).
+
+## Foundry v14
+- [x] On 14.369 every pack opens with no invalid entry (2026-12-19). Repeat on each new v14 build the table moves to.

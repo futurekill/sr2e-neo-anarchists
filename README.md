@@ -1,6 +1,6 @@
 # Shadowrun 2E: Neo-Anarchists' Guide to Real Life
 
-A Foundry VTT V13 module bringing *The Neo-Anarchists' Guide to Real Life* (FASA 7208) to the [Shadowrun 2nd Edition system](https://github.com/futurekill/sr2e-foundryvtt) (`sr2e`). The book's street gear: holdout weapons, designer armor clothing, security and surveillance gear, lifestyles, and semiballistic transports.
+A Foundry VTT module bringing *The Neo-Anarchists' Guide to Real Life* (FASA 7208) to the [Shadowrun 2nd Edition system](https://github.com/futurekill/sr2e-foundryvtt) (`sr2e`). The book's street gear: holdout weapons, designer armor clothing, security and surveillance gear, lifestyles, and semiballistic transports.
 
 ## Contents
 
@@ -18,7 +18,7 @@ A Foundry VTT V13 module bringing *The Neo-Anarchists' Guide to Real Life* (FASA
 
 ## Requirements
 
-- Foundry VTT V13
+- Foundry VTT V13 or V14
 - The `sr2e` system, version 0.183.0 or later
 
 ## Installation
